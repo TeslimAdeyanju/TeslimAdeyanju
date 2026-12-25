@@ -36,7 +36,7 @@ I build Power BI semantic models, star-schema data models, SQL data pipelines an
 <table>
   <tr>
     <td width="33%" align="center" valign="middle"><a href="https://github.com/TeslimAdeyanju/NHS-Trust-Financial-Analytics"><img src="https://raw.githubusercontent.com/TeslimAdeyanju/NHS-Trust-Financial-Analytics/main/docs/images/nhs_trust_financial_analytics_lifecycle.png" alt="NHS Trust Financial Analytics" height="200" /></a></td>
-    <td width="33%" align="center" valign="middle"><a href="https://github.com/TeslimAdeyanju/NHS-Waiting-List-Analytics"><img src="https://raw.githubusercontent.com/TeslimAdeyanju/NHS-Waiting-List-Analytics/main/assets/end_to_end_analytics_pipeline.png" alt="NHS Waiting List Analytics" height="200" /></a></td>
+    <td width="33%" align="center" valign="middle"><a href="https://github.com/TeslimAdeyanju/NHS-Waiting-List-Analytics"><img src="https://raw.githubusercontent.com/TeslimAdeyanju/NHS-Waiting-List-Analytics/main/screenshots/waiting_list_trend.png" alt="NHS Waiting List Analytics" width="100%" /></a></td>
     <td width="33%" align="center" valign="middle"><a href="https://github.com/TeslimAdeyanju/Financial-Report-Intelligence-System"><img src="https://raw.githubusercontent.com/TeslimAdeyanju/Financial-Report-Intelligence-System/main/docs/assets/fris_workflow_white.svg" alt="Financial Report Intelligence System" height="200" /></a></td>
   </tr>
   <tr>
@@ -46,7 +46,7 @@ I build Power BI semantic models, star-schema data models, SQL data pipelines an
   </tr>
   <tr>
     <td align="center" valign="top"><sub>Financial health of 206 NHS Trusts over 3 years (2.18M rows)</sub><br /><sub><strong>Python · MySQL · Power BI</strong></sub></td>
-    <td align="center" valign="top"><sub>What is driving the 4.4m → 7.7m waiting list (2019–2025)</sub><br /><sub><strong>Python · Databricks · Power BI</strong></sub></td>
+    <td align="center" valign="top"><sub>Why the NHS waiting list falls: more treatment, or fewer people joining (2019–2025)</sub><br /><sub><strong>Python · Databricks · Power BI</strong></sub></td>
     <td align="center" valign="top"><sub>Metrics, risk flags and commentary from annual reports</sub><br /><sub><strong>Python · Multi-agent AI · LLM</strong></sub></td>
   </tr>
 </table>
@@ -77,7 +77,7 @@ I build Power BI semantic models, star-schema data models, SQL data pipelines an
     <tr>
       <td><strong>NHS Waiting List Analytics</strong></td>
       <td>Python, MySQL, Databricks, Power BI</td>
-      <td>RTT pipeline across all NHS England trusts (2019–2025) testing whether the 4.4m → 7.7m waiting list growth reflects throughput or suppressed referrals</td>
+      <td>RTT pipeline across NHS and independent sector providers in England (April 2019 to March 2025), agreed to NHS England&#39;s published totals. The list fell in early COVID because fewer people joined, and in 2024/25 while treatments rose by 4.0%</td>
       <td><a href="https://github.com/TeslimAdeyanju/NHS-Waiting-List-Analytics">View Project</a></td>
     </tr>
     <tr>
