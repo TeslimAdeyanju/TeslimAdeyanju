@@ -10,7 +10,6 @@
 </p>
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1fHPqIkPL0AxcLaYZeB4iRKCTUEeXivD8/view"><strong>View CV</strong></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/adeyanjuteslimuthman">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://adeyanjuteslim.co.uk">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://pypi.org/project/fda-toolkit/">FDA Toolkit on PyPI</a> &nbsp;·&nbsp;
