@@ -34,7 +34,7 @@ I build Power BI semantic models, star-schema data models, SQL data pipelines an
 
 <table>
   <tr>
-    <td width="33%" align="center" valign="middle"><a href="https://github.com/TeslimAdeyanju/NHS-Trust-Financial-Analytics"><img src="https://raw.githubusercontent.com/TeslimAdeyanju/NHS-Trust-Financial-Analytics/main/project_guide/images/nhs_trust_financial_analytics_lifecycle.png" alt="NHS Trust Financial Analytics" height="200" /></a></td>
+    <td width="33%" align="center" valign="middle"><a href="https://github.com/TeslimAdeyanju/NHS-Trust-Financial-Analytics"><img src="https://raw.githubusercontent.com/TeslimAdeyanju/NHS-Trust-Financial-Analytics/main/project_guide/images/nhs_provider_deficit_chart.svg" alt="NHS Trust Financial Analytics: chart of the official NHS provider result, 2021/22 to 2025/26" width="100%" /></a></td>
     <td width="33%" align="center" valign="middle"><a href="https://github.com/TeslimAdeyanju/NHS-Waiting-List-Analytics"><img src="https://raw.githubusercontent.com/TeslimAdeyanju/NHS-Waiting-List-Analytics/main/screenshots/waiting_list_trend.png" alt="NHS Waiting List Analytics" width="100%" /></a></td>
     <td width="33%" align="center" valign="middle"><a href="https://github.com/TeslimAdeyanju/Financial-Report-Intelligence-System"><img src="https://raw.githubusercontent.com/TeslimAdeyanju/Financial-Report-Intelligence-System/main/docs/assets/fris_workflow_white.svg" alt="Financial Report Intelligence System" height="200" /></a></td>
   </tr>
