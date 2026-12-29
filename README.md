@@ -70,7 +70,7 @@ I build Power BI semantic models, star-schema data models, SQL data pipelines an
     <tr>
       <td><strong>NHS Trust Financial Analytics</strong></td>
       <td>Python, MySQL, SQL, Power BI</td>
-      <td>End-to-end ETL pipeline covering 206 NHS Trusts across 3 financial years — star schema, KPI views, Power BI export</td>
+      <td>Five years of NHS trust accounts rebuilt with Python and SQL, reconciled to the official accounts, with a Power BI report in progress</td>
       <td><a href="https://github.com/TeslimAdeyanju/NHS-Trust-Financial-Analytics">View Project</a></td>
     </tr>
     <tr>
