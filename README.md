@@ -44,7 +44,7 @@ I build Power BI semantic models, star-schema data models, SQL data pipelines an
     <td align="center" valign="top"><strong><a href="https://github.com/TeslimAdeyanju/Financial-Report-Intelligence-System">Financial Report Intelligence System</a></strong></td>
   </tr>
   <tr>
-    <td align="center" valign="top"><sub>Financial health of 206 NHS Trusts over 3 years (2.18M rows)</sub><br /><sub><strong>Python · MySQL · Power BI</strong></sub></td>
+    <td align="center" valign="top"><sub>Five years of NHS trust accounts, reconciled to the official figures</sub><br /><sub><strong>Python · MySQL · Power BI</strong></sub></td>
     <td align="center" valign="top"><sub>Why the NHS waiting list falls: more treatment, or fewer people joining (2019–2025)</sub><br /><sub><strong>Python · Databricks · Power BI</strong></sub></td>
     <td align="center" valign="top"><sub>Metrics, risk flags and commentary from annual reports</sub><br /><sub><strong>Python · Multi-agent AI · LLM</strong></sub></td>
   </tr>
